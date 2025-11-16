@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph" app:startDestination="@id/taskListFragment">
+
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="com.example.babybillion.ui.tasklist.TaskListFragment"
+        android:label="Tasks" >
+        <action android:id="@+id/action_to_add_edit"
+            app:destination="@id/addEditTaskFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditTaskFragment"
+        android:name="com.example.babybillion.ui.addedit.AddEditTaskFragment"
+        android:label="Add / Edit Task" >
+        <argument android:name="taskId" app:argType="long" android:defaultValue="0" />
+    </fragment>
+</navigation>
